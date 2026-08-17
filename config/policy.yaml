@@ -1,0 +1,14 @@
+confidence_threshold: 0.75
+human_gate_amount: 500
+max_react_steps: 4
+receipt_required_above: 25
+meal_individual_cap: 75
+meal_team_per_person_cap: 50
+client_entertainment_cap: 150
+alcohol_share_cap: 0.20
+software_auto_cap: 500
+software_manager_cap: 1000
+peripheral_cap: 200
+hotel_domestic_cap: 250
+hotel_international_cap: 350
+submission_deny_after_days: 60

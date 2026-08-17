@@ -1,0 +1,17 @@
+# Optional mcp-gateway downstream registration (copy into mcp-gateway/config/gateway.yaml)
+downstream_servers:
+  - id: postgres_spend
+    command: python
+    args: ["-m", "servers.postgres_spend.server"]
+    namespace: postgres
+    optional: true
+  - id: rag_hybrid
+    command: python
+    args: ["-m", "servers.rag_hybrid_mcp.server"]
+    namespace: rag
+    optional: true
+  - id: github_escalation
+    command: python
+    args: ["-m", "servers.github_escalation.server"]
+    namespace: github
+    optional: true

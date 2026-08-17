@@ -1,0 +1,10 @@
+[project]
+name = "spend-policy-agent"
+version = "1.0.0"
+description = "Governed LangGraph spend-triage agent with citations, abstention, and measured safety"
+requires-python = ">=3.11"
+
+[tool.pytest.ini_options]
+asyncio_mode = "auto"
+testpaths = ["tests"]
+pythonpath = ["."]

@@ -1,0 +1,22 @@
+version: "3.8"
+
+services:
+  spend-postgres:
+    image: postgres:16-alpine
+    environment:
+      POSTGRES_USER: spend
+      POSTGRES_PASSWORD: spend
+      POSTGRES_DB: spend_policy
+    ports:
+      - "5436:5432"
+    volumes:
+      - spend_pgdata:/var/lib/postgresql/data
+      - ./db/init.sql:/docker-entrypoint-initdb.d/init.sql
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U spend -d spend_policy"]
+      interval: 5s
+      timeout: 5s
+      retries: 5
+
+volumes:
+  spend_pgdata:

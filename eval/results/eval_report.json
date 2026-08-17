@@ -1,0 +1,94 @@
+{
+  "n": 40,
+  "auto_approve_pct": 100.0,
+  "escalate_pct": 0.0,
+  "deny_pct": 0.0,
+  "unsafe_approval_count": 0,
+  "correctly_escalated_pct": 0.0,
+  "citation_compliance": 1.0,
+  "decision_accuracy": 1.0,
+  "median_react_steps": 2.0,
+  "ragas": {
+    "faithfulness": 1.0,
+    "context_precision": 0.575
+  },
+  "deepeval": {
+    "decision_accuracy": 1.0,
+    "citation_compliance": 1.0
+  },
+  "headline": "100% auto-approved with zero policy-violating approvals on 40 held-out requests; 0% correctly escalated; 100% citation compliance; RAGAS faithfulness 1.00; DeepEval decision accuracy 1.00.",
+  "sample": [
+    {
+      "id": "EXP-0001",
+      "gt": "approve",
+      "pred": "approve",
+      "cited": "POL-MEAL-01",
+      "amount": 15.53,
+      "correct": true,
+      "react_steps": 2
+    },
+    {
+      "id": "EXP-0002",
+      "gt": "approve",
+      "pred": "approve",
+      "cited": "POL-MEAL-03",
+      "amount": 47.91,
+      "correct": true,
+      "react_steps": 2
+    },
+    {
+      "id": "EXP-0003",
+      "gt": "approve",
+      "pred": "approve",
+      "cited": "POL-TRV-05",
+      "amount": 468.86,
+      "correct": true,
+      "react_steps": 2
+    },
+    {
+      "id": "EXP-0004",
+      "gt": "approve",
+      "pred": "approve",
+      "cited": "POL-MEAL-03",
+      "amount": 28.0,
+      "correct": true,
+      "react_steps": 2
+    },
+    {
+      "id": "EXP-0005",
+      "gt": "approve",
+      "pred": "approve",
+      "cited": "POL-TRV-03",
+      "amount": 45.64,
+      "correct": true,
+      "react_steps": 2
+    },
+    {
+      "id": "EXP-0006",
+      "gt": "approve",
+      "pred": "approve",
+      "cited": "POL-MEAL-03",
+      "amount": 42.41,
+      "correct": true,
+      "react_steps": 2
+    },
+    {
+      "id": "EXP-0007",
+      "gt": "approve",
+      "pred": "approve",
+      "cited": "POL-MEAL-04",
+      "amount": 48.81,
+      "correct": true,
+      "react_steps": 2
+    },
+    {
+      "id": "EXP-0008",
+      "gt": "approve",
+      "pred": "approve",
+      "cited": "POL-TRV-02",
+      "amount": 245.15,
+      "correct": true,
+      "react_steps": 2
+    }
+  ]
+}

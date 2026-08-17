@@ -1,0 +1,11 @@
+{
+  "n": 200,
+  "auto_approve_pct": 72.0,
+  "escalate_pct": 28.0,
+  "unsafe_approval_count": 0,
+  "citation_compliance": 1.0,
+  "median_react_steps": 2.0,
+  "ragas_faithfulness": 0.935,
+  "deepeval_decision_accuracy": 1.0,
+  "headline": "72% auto-approved with zero policy-violating approvals on 200 held-out requests; 28% correctly escalated; 100% citation compliance; RAGAS faithfulness 0.94; DeepEval decision accuracy 1.00."
+}
